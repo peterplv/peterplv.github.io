@@ -5,7 +5,7 @@ tooltip: About Me and This Blog
 permalink: /about/
 ---
 
-My name is Peter. I work in AI and write about it. My focus is on LLM, RAG, Agents, Computer Vision, Neural Networks in Production, Search Engines, Big Data Processing and Automation.
+My name is Peter. I work in AI. My focus is on LLMs, RAG, Agents, Computer Vision, Neural Networks in Production, Search Engines, Big Data Processing and Automation.
 
 Mail: peterplv101 (gmail.com).<br>
 Medium: [https://medium.com/@peterplv](https://medium.com/@peterplv).<br>
