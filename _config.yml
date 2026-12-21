@@ -11,5 +11,10 @@ permalink: /:categories/:year/:month/:day/:title
 
 theme: minima
 
+kramdown:
+  typographic_symbols:
+    ndash: "--"
+    mdash: "---"
+
 #plugins:
 #  - jekyll-redirect-from
