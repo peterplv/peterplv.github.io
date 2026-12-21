@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "llama.cpp —help: Commands and Parameters Reference"
+title:  "llama.cpp \-\-help: Commands and Parameters Reference"
 date:   2026-11-19 15:13:00 +0300
 ---
 
