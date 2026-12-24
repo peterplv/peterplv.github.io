@@ -9,9 +9,9 @@ date:   2026-11-19 15:13:00 +0300
 <br>
 A [reference for the main llama.cpp commands and parameters](https://github.com/peterplv/llama.cpp.help). It covers the main inference utilities: llama-cli, llama-completion, and llama-server. It includes all the commands and parameters you can get by running, for example, "llama-cli \-\-help" or "llama-server \-\-help", in the same order. I went through all the arguments one by one and tried to write short but, I hope, clear comments for each of them.
 
-I don't use all of **llama.cpp**'s features in my work, so I had to study a significant part of the parameters using AI, the available original documentation, and, in some cases, the source code. This was not simple copy-pasting of **LLM** answers or information from the Web. I tried to understand how each parameter works: how it is designed, what it affects, where it comes from, etc. Only after I understood a parameter (in some cases better, in others less so) did I write a short comment in my own words, as I understood it myself.
+I don't use all of **llama.cpp**'s features in my work. For a significant part of the parameters, I had to study them with the help of AI, read the available original documentation, and, in some cases, review the source code. I also ran many comparative tests with different settings in real-world use.
 
-For each parameter, I first give its name, template, and short description from the built-in **llama.cpp** help. After that comes my more detailed comment.
+Each parameter is first given with its name, template, and short description from the built-in **llama.cpp** help. After that comes my more detailed explanation.
 
 This reference does not claim to be the most accurate and complete explanation of the main **llama.cpp** commands and parameters, but I hope it will be useful, including for beginners.
 
