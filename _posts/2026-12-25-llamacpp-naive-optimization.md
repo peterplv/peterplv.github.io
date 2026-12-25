@@ -728,7 +728,7 @@ Summary of the results:<br>
 - Average prompt processing speed (prefill): **1268.8 t/s** vs. **1071.7 t/s**;
 - Average generation speed: **29.7 t/s** vs. **28.1 t/s**.
 
-Important note:<br>
+Note:<br>
 - The context window was only **16384** tokens out of **131072**;
 - We did not fill the whole context to measure speed at different depths. The input prompt was only **6744** tokens. Measurements at different depths with the standard **llama-bench** are shown below.
 
