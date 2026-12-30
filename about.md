@@ -9,7 +9,7 @@ My name is Peter. I work in AI. My focus is on LLMs, RAG, Agents, Computer Visio
 
 Mail: peterplv101 (gmail.com).<br>
 Medium: [https://medium.com/@peterplv](https://medium.com/@peterplv).<br>
-GitHub: [https://github.com/peterplv1](https://github.com/peterplv)<br>
+GitHub: [https://github.com/peterplv](https://github.com/peterplv)<br>
 
 Welcome!
 <svg class="about-emoji" width="40" height="40" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
